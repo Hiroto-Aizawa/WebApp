@@ -116,7 +116,3 @@ backend/media/
 backend/staticfiles/
 
 # Markdown files
-README.md
-ENV.md
-CLAUDE.md
-docker.md
