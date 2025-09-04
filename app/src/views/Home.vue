@@ -26,6 +26,7 @@
 </template>
 
 <script setup>
+import { computed } from 'vue'
 import { useQuery } from '@vue/apollo-composable'
 import { GET_USERS } from '@/graphql/queries'
 
